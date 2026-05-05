@@ -1,0 +1,13 @@
+Deep Learning (DL)
+
+Description: Deep Learning is a branch of artificial intelligence that
+focuses on training neural networks with multiple layers to learn
+patterns from large amounts of data. It mimics how the human brain
+processes information, enabling machines to perform complex tasks such
+as image recognition, speech processing, natural language understanding,
+and decision-making. Deep learning is widely used in technologies like
+self-driving cars, virtual assistants, and recommendation systems.
+
+Summary: Deep Learning is a subset of AI that uses multi-layered neural
+networks to automatically learn from data and solve complex problems
+like image and speech recognition.

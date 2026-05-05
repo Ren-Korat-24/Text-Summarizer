@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Text Summarizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="intro">
+      <h1>One Text Summarizer</h1>
+      <p class="subtitle">Upload or paste long content, choose a length, then click Summarize Text.</p>
+    </section>
+
+    <section class="summarizer">
+      <div class="input-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="label">Input Text</p>
+            <h2>Add your content</h2>
+          </div>
+          <label class="upload-button" for="fileInput">Upload .txt</label>
+          <input id="fileInput" type="file" accept=".txt,text/plain">
+        </div>
+
+        <textarea id="textInput" placeholder="Paste your paragraph, article, assignment notes, or research text here..."></textarea>
+
+        <div class="stats-row">
+          <span id="wordCount">0 words</span>
+          <span id="charCount">0 characters</span>
+        </div>
+
+        <div class="controls">
+          <label for="summaryLength">Summary length</label>
+          <select id="summaryLength" autocomplete="off">
+            <option value="" selected disabled>Choose length</option>
+            <option value="short">Short</option>
+            <option value="medium">Medium</option>
+            <option value="detailed">Detailed</option>
+          </select>
+          <button id="summarizeBtn" type="button">Summarize Text</button>
+        </div>
+      </div>
+
+      <div class="output-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="label">Output Summary</p>
+            <h2>Your result</h2>
+          </div>
+          <button id="copyBtn" type="button" class="ghost-button">Copy</button>
+        </div>
+
+        <div id="summaryOutput" class="summary-box">
+          <p>Your summarized text will appear here.</p>
+        </div>
+
+        <div class="model-note">
+          <span>Ready for Hugging Face NLP API integration</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/script.js?v=api-2"></script>
+</body>
+</html>

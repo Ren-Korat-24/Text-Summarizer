@@ -1,0 +1,14 @@
+# Ignore ML models
+results/
+saved_summary_model/
+
+# Ignore datasets
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+env/
